@@ -1,0 +1,28 @@
+{
+ "sfx": [
+  "tile1",
+  "tile2",
+  "tile3",
+  "tile4",
+  "gap1",
+  "gap2",
+  "gap3",
+  "bad1",
+  "bad2",
+  "undo1",
+  "undo2",
+  "line1",
+  "hint",
+  "light",
+  "win",
+  "star",
+  "lose",
+  "tap1",
+  "tap2",
+  "open",
+  "mode",
+  "revive"
+ ],
+ "music": "music",
+ "music_s": 116.81
+}
